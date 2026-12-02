@@ -27,10 +27,10 @@ AI content pipelines · n8n automations · Claude skills & MCP servers · market
 
 | Project | What it does |
 |---------|--------------|
-| [Instant_Production](https://github.com/RjRahulSharma01/Instant_Production) | My agency's website and blog engine: scheduled auto-publishing, pre-flight checks, daily analytics snapshots and a custom admin |
-| [n8n-marketing-automations](https://github.com/RjRahulSharma01/n8n-marketing-automations) | Production n8n workflows: an AI video autoposter, a LinkedIn daily autopilot and a hiring-signal outreach engine |
-| [claude-skills-for-marketers](https://github.com/RjRahulSharma01/claude-skills-for-marketers) | Claude skills for briefs, LinkedIn posts, repurposing, SEO briefs, India ad compliance and a daily blog autopilot |
-| [awesome-ai-marketing](https://github.com/RjRahulSharma01/awesome-ai-marketing) | My curated list of AI tools and workflows for marketers |
+| [Instant_Production](https://github.com/rahulsharmamat/Instant_Production) | My agency's website and blog engine: scheduled auto-publishing, pre-flight checks, daily analytics snapshots and a custom admin |
+| [n8n-marketing-automations](https://github.com/rahulsharmamat/n8n-marketing-automations) | Production n8n workflows: an AI video autoposter, a LinkedIn daily autopilot and a hiring-signal outreach engine |
+| [claude-skills-for-marketers](https://github.com/rahulsharmamat/claude-skills-for-marketers) | Claude skills for briefs, LinkedIn posts, repurposing, SEO briefs, India ad compliance and a daily blog autopilot |
+| [awesome-ai-marketing](https://github.com/rahulsharmamat/awesome-ai-marketing) | My curated list of AI tools and workflows for marketers |
 
 ### Coming next
 
